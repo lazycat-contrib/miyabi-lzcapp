@@ -9,8 +9,8 @@ application:
       backend: http://miyabi:8080/
 services:
   miyabi:
-    # upstream: ghcr.io/ppxb/miyabi:v1.0.12
-    image: ghcr.1ms.run/ppxb/miyabi:v1.0.12
+    # upstream: ghcr.io/ppxb/miyabi:v1.0.13
+    image: ghcr.1ms.run/ppxb/miyabi:v1.0.13
     environment:
       - TZ=Asia/Shanghai
       - MIYABI_LISTEN=:8080
